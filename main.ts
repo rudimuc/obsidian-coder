@@ -6,6 +6,7 @@ import { Base85Encoder, Base85Decoder } from "./Base85";
 import { TextToBase16Encoder, Base16ToTextDecoder } from "./Base16";
 import { TextToBase32Encoder, Base32ToTextDecoder } from "./Base32";
 import { Rot13Encoder, Rot13Decoder } from "./Rot13";
+import { Rot18Encoder, Rot18Decoder } from "./Rot18";
 import { AtbashEncoder, AtbashDecoder } from "./Atbash";
 
 interface CoderSettings {
@@ -31,6 +32,8 @@ export default class CoderPlugin extends Plugin {
 		new Base32ToTextDecoder(),
 		new Rot13Encoder(),
 		new Rot13Decoder(),
+		new Rot18Encoder(),
+		new Rot18Decoder(),
 		new AtbashEncoder(),
 		new AtbashDecoder()
 	];

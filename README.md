@@ -14,6 +14,7 @@ Currently supported algorithms are:
 - Base64
 - Base85
 - ROT13
+- ROT18
 
 ## Installation
 ### From within Obsidian
@@ -45,6 +46,8 @@ Following conversions are available
 | base85    | text          | transform-base85-text  |
 | text      | ROT13         | transform-text-rot13   |
 | ROT13     | text          | transform-rot13-text   |
+| text      | ROT18         | transform-text-rot18   |
+| ROT18     | text          | transform-rot18-text   |
 | text      | atbash        | transform-text-atbash  |
 | atbash    | text          | transform-atbash-text  |
 
